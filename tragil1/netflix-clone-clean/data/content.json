@@ -1,0 +1,177 @@
+{
+  "movies": [
+    {
+      "id": "movie_1",
+      "title": "The Dark Knight",
+      "type": "movie",
+      "year": 2008,
+      "genre": ["Action", "Crime", "Drama"],
+      "rating": 9.0,
+      "duration": 152,
+      "synopsis": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+      "director": "Christopher Nolan",
+      "cast": [
+        {"name": "Christian Bale", "character": "Bruce Wayne / Batman"},
+        {"name": "Heath Ledger", "character": "Joker"},
+        {"name": "Aaron Eckhart", "character": "Harvey Dent / Two-Face"},
+        {"name": "Michael Caine", "character": "Alfred Pennyworth"}
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_SX300.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/EXeTwQWrcwY/maxresdefault.jpg",
+      "videoUrl": "sample-videos/dark-knight.mp4",
+      "trailerUrl": "https://www.youtube.com/watch?v=EXeTwQWrcwY",
+      "featured": true,
+      "trending": true,
+      "popular": false
+    },
+    {
+      "id": "movie_2",
+      "title": "Inception",
+      "type": "movie",
+      "year": 2010,
+      "genre": ["Action", "Sci-Fi", "Thriller"],
+      "rating": 8.8,
+      "duration": 148,
+      "synopsis": "A thief who enters people's dreams and steals their secrets gets a chance to have his criminal record erased in exchange for performing an impossible task: inception.",
+      "director": "Christopher Nolan",
+      "cast": [
+        {"name": "Leonardo DiCaprio", "character": "Dom Cobb"},
+        {"name": "Marion Cotillard", "character": "Mal"},
+        {"name": "Tom Hardy", "character": "Eames"},
+        {"name": "Ellen Page", "character": "Ariadne"}
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_SX300.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/YoHD9XEInc0/maxresdefault.jpg",
+      "videoUrl": "sample-videos/inception.mp4",
+      "trailerUrl": "https://www.youtube.com/watch?v=YoHD9XEInc0",
+      "featured": false,
+      "trending": true,
+      "popular": true
+    },
+    {
+      "id": "movie_3",
+      "title": "Interstellar",
+      "type": "movie",
+      "year": 2014,
+      "genre": ["Adventure", "Drama", "Sci-Fi"],
+      "rating": 8.6,
+      "duration": 169,
+      "synopsis": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+      "director": "Christopher Nolan",
+      "cast": [
+        {"name": "Matthew McConaughey", "character": "Cooper"},
+        {"name": "Anne Hathaway", "character": "Brand"},
+        {"name": "Jessica Chastain", "character": "Murph"},
+        {"name": "Michael Caine", "character": "Professor Brand"}
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BZjdkOTU3MDktN2IxOS00OGEyLWFmMjktY2FiMmZkNWIyODZiXkEyXkFqcGdeQXVyMTMxODk2OTU@._V1_SX300.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/zSWdZVtXT7E/maxresdefault.jpg",
+      "videoUrl": "sample-videos/interstellar.mp4",
+      "trailerUrl": "https://www.youtube.com/watch?v=zSWdZVtXT7E",
+      "featured": false,
+      "trending": false,
+      "popular": true
+    }
+  ],
+  "series": [
+    {
+      "id": "series_1",
+      "title": "Stranger Things",
+      "type": "series",
+      "year": 2016,
+      "genre": ["Drama", "Fantasy", "Horror"],
+      "rating": 8.7,
+      "synopsis": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+      "creator": "The Duffer Brothers",
+      "cast": [
+        {"name": "Millie Bobby Brown", "character": "Eleven"},
+        {"name": "Finn Wolfhard", "character": "Mike Wheeler"},
+        {"name": "Winona Ryder", "character": "Joyce Byers"},
+        {"name": "David Harbour", "character": "Jim Hopper"}
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BN2ZmYjg1YmItNWQ4OC00YWM0LWE0ZDktYThjOTZiZjhhN2Q2XkEyXkFqcGdeQXVyNjgxNTQ3Mjk@._V1_SX300.jpg",
+      "thumbnail": "https://occ-0-2794-2219.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABXYqjKlOlz6xlkwvtdV-YwdBm-GJnPkKoGJJzPaJGXXbT7gzPqQ8wbX4pIoSCu0jD3PL8c9wgkBDBkDpbBu9bkBkP9U.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=b9EkMc79ZSU",
+      "featured": true,
+      "trending": true,
+      "popular": true,
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "episodes": [
+            {
+              "id": "st_s1e1",
+              "episodeNumber": 1,
+              "title": "Chapter One: The Vanishing of Will Byers",
+              "duration": 47,
+              "synopsis": "On his way home from a friend's house, young Will sees something terrifying. Nearby, a sinister secret lurks in the depths of a government lab.",
+              "videoUrl": "sample-videos/stranger-things-s1e1.mp4",
+              "thumbnail": "https://i.ytimg.com/vi/XcnHOQ-cHa0/maxresdefault.jpg"
+            },
+            {
+              "id": "st_s1e2",
+              "episodeNumber": 2,
+              "title": "Chapter Two: The Weirdo on Maple Street",
+              "duration": 55,
+              "synopsis": "Lucas, Mike and Dustin try to talk to the girl they found in the woods. Hopper questions an anxious Joyce about an unsettling phone call.",
+              "videoUrl": "sample-videos/stranger-things-s1e2.mp4",
+              "thumbnail": "https://i.ytimg.com/vi/XcnHOQ-cHa0/maxresdefault.jpg"
+            }
+          ]
+        },
+        {
+          "seasonNumber": 2,
+          "episodes": [
+            {
+              "id": "st_s2e1",
+              "episodeNumber": 1,
+              "title": "Chapter One: MADMAX",
+              "duration": 48,
+              "synopsis": "As the town preps for Halloween, a high-scoring rival shakes things up at the arcade, and a skeptical Hopper inspects a field of rotting pumpkins.",
+              "videoUrl": "sample-videos/stranger-things-s2e1.mp4",
+              "thumbnail": "https://i.ytimg.com/vi/XcnHOQ-cHa0/maxresdefault.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "series_2",
+      "title": "Breaking Bad",
+      "type": "series",
+      "year": 2008,
+      "genre": ["Crime", "Drama", "Thriller"],
+      "rating": 9.5,
+      "synopsis": "A high school chemistry teacher diagnosed with inoperable lung cancer turns to manufacturing and selling methamphetamine to secure his family's future.",
+      "creator": "Vince Gilligan",
+      "cast": [
+        {"name": "Bryan Cranston", "character": "Walter White"},
+        {"name": "Aaron Paul", "character": "Jesse Pinkman"},
+        {"name": "Anna Gunn", "character": "Skyler White"},
+        {"name": "Dean Norris", "character": "Hank Schrader"}
+      ],
+      "poster": "https://m.media-amazon.com/images/M/MV5BMjhiMzgxZTctNDc1Ni00OTIxLTlhMTYtZTA3ZWFkODRkNmFmXkEyXkFqcGdeQXVyNzkwMjQ5NzM@._V1_SX300.jpg",
+      "thumbnail": "https://i.ytimg.com/vi/HhesaQXLuRY/maxresdefault.jpg",
+      "trailerUrl": "https://www.youtube.com/watch?v=HhesaQXLuRY",
+      "featured": false,
+      "trending": false,
+      "popular": true,
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "episodes": [
+            {
+              "id": "bb_s1e1",
+              "episodeNumber": 1,
+              "title": "Pilot",
+              "duration": 58,
+              "synopsis": "Diagnosed with terminal cancer, a high school teacher tries to secure his family's financial future by producing and distributing crystal meth.",
+              "videoUrl": "sample-videos/breaking-bad-s1e1.mp4",
+              "thumbnail": "https://i.ytimg.com/vi/HhesaQXLuRY/maxresdefault.jpg"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

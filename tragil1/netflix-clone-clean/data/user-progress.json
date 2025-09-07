@@ -1,0 +1,64 @@
+{
+  "profiles": {
+    "paul": {
+      "watchHistory": [
+        {
+          "contentId": "movie_1",
+          "watchedAt": "2024-09-01T14:30:00Z",
+          "progress": 152,
+          "completed": true
+        },
+        {
+          "contentId": "st_s1e1",
+          "watchedAt": "2024-09-02T19:45:00Z",
+          "progress": 1580,
+          "completed": false
+        }
+      ],
+      "myList": ["movie_2", "series_1"],
+      "likes": ["movie_1", "series_1"],
+      "currentlyWatching": [
+        {
+          "contentId": "st_s1e1",
+          "progress": 1580,
+          "lastWatched": "2024-09-02T19:45:00Z"
+        }
+      ]
+    },
+    "alon": {
+      "watchHistory": [],
+      "myList": ["movie_3"],
+      "likes": ["movie_3"],
+      "currentlyWatching": []
+    },
+    "ronni": {
+      "watchHistory": [
+        {
+          "contentId": "movie_2",
+          "watchedAt": "2024-08-30T21:15:00Z",
+          "progress": 148,
+          "completed": true
+        }
+      ],
+      "myList": ["series_1"],
+      "likes": ["movie_2"],
+      "currentlyWatching": []
+    },
+    "anna": {
+      "watchHistory": [],
+      "myList": [],
+      "likes": [],
+      "currentlyWatching": []
+    },
+    "noa": {
+      "watchHistory": [],
+      "myList": ["movie_1", "movie_2"],
+      "likes": [],
+      "currentlyWatching": []
+    }
+  },
+  "metadata": {
+    "lastUpdated": "2024-09-07T12:00:00Z",
+    "version": "1.0.0"
+  }
+}
